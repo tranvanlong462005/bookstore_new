@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="md_theme_light_primary">#6750A4</color>
+    <color name="md_theme_light_onPrimary" tools:keep="@color/md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer" tools:keep="@color/md_theme_light_primaryContainer">#EADDFF</color>
+    <color name="md_theme_light_onPrimaryContainer" tools:keep="@color/md_theme_light_onPrimaryContainer">#21005D</color>
+    <color name="md_theme_light_secondary" tools:keep="@color/md_theme_light_secondary">#625B71</color>
+    <color name="md_theme_light_onSecondary" tools:keep="@color/md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer" tools:keep="@color/md_theme_light_secondaryContainer">#E8DEF8</color>
+    <color name="md_theme_light_onSecondaryContainer" tools:keep="@color/md_theme_light_onSecondaryContainer">#1D192B</color>
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground" tools:keep="@color/md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface" tools:keep="@color/md_theme_light_surface">#FFFBFE</color>
+    <color name="md_theme_light_onSurface" tools:keep="@color/md_theme_light_onSurface">#1C1B1F</color>
+</resources>

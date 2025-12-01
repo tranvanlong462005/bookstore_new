@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830623343894",
+    "project_id": "bookstore-192e2",
+    "storage_bucket": "bookstore-192e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830623343894:android:e54f0e21f5d83912bd5c37",
+        "android_client_info": {
+          "package_name": "com.example.bookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA1HcvPFSh9RfFkPeRcfybiSWSZPpnzlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
